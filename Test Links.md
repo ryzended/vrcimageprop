@@ -1,4 +1,4 @@
-<img width="736" height="1040" alt="изображение" src="https://github.com/user-attachments/assets/8d735d6e-7ee9-411f-923b-5005969e8c61" />https://i.pinimg.com/736x/7d/98/32/7d9832caee94adff6696b669559235d5.jpg
+https://i.pinimg.com/736x/b0/70/43/b070439e8935c508c5c9fa6aec8fe57b.jpg
 https://i.pinimg.com/1200x/8e/d7/b5/8ed7b54d2b0571424d3494bc7cbe719b.jpg
 https://i.pinimg.com/736x/6e/1b/47/6e1b47d4c126e7690788906d2be01277.jpg
 https://i.pinimg.com/736x/70/d3/6c/70d36c1f4d8290b1b8a1aa8fcf6cb2ed.jpg
